@@ -1,0 +1,2 @@
+In terminal using CMD for activate environment-->
+venv\Scripts\activate
